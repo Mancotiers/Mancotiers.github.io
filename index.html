@@ -1,153 +1,201 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>❤️ Her Zaman İyi Ki Sen ❤️</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="stylesheet" href="style.css">
+    <title>❤️ Sana Bir Sürprizim Var ❤️</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 </head>
 
 <body>
 
-<!-- Açılış -->
+<!-- Background -->
 
-<section id="welcome">
-
-<div class="overlay"></div>
-
-<div class="content">
-
-<h1>❤️</h1>
-
-<h2>Senin için küçük bir sürprizim var...</h2>
-
-<button id="startBtn">
-Sürprizi Aç
-</button>
-
+<div id="background">
+    <div id="stars"></div>
+    <div id="hearts"></div>
 </div>
+
+<!-- Welcome -->
+
+<section id="welcome" class="screen active">
+
+    <div class="glass">
+
+        <h1>❤️</h1>
+
+        <h2>Senin İçin Küçük Bir Sürpriz Hazırladım</h2>
+
+        <p>
+
+            Sonuna kadar açmayı unutma...
+
+        </p>
+
+        <button id="startBtn">
+
+            Sürprizi Aç
+
+        </button>
+
+    </div>
 
 </section>
 
-<!-- Kartlar -->
+<!-- Cards -->
 
-<section id="cards" class="hidden">
+<section id="cards" class="screen hidden">
 
-<h1 class="pageTitle">
+    <h1 class="title">
 
-Seni Her Şeyden Çok Seven ❤️
+        Birer Birer Aç ❤️
 
-</h1>
+    </h1>
 
-<div class="cards">
+    <div class="cardContainer">
 
-<div class="card" data-image="images/1.jpg">
-<div class="heart">❤️</div>
-<h2>Seni</h2>
-</div>
+        <div class="card" data-image="images/1.jpg">
 
-<div class="card" data-image="images/2.jpg">
-<div class="heart">❤️</div>
-<h2>Her</h2>
-</div>
+            <span>Seni</span>
 
-<div class="card" data-image="images/3.jpg">
-<div class="heart">❤️</div>
-<h2>Şeyden</h2>
-</div>
+        </div>
 
-<div class="card" data-image="images/4.jpg">
-<div class="heart">❤️</div>
-<h2>Çok</h2>
-</div>
+        <div class="card" data-image="images/2.jpg">
 
-<div class="card" data-image="images/5.jpg">
-<div class="heart">❤️</div>
-<h2>Seven</h2>
-</div>
+            <span>Her</span>
 
-</div>
+        </div>
+
+        <div class="card" data-image="images/3.jpg">
+
+            <span>Şeyden</span>
+
+        </div>
+
+        <div class="card" data-image="images/4.jpg">
+
+            <span>Çok</span>
+
+        </div>
+
+        <div class="card" data-image="images/5.jpg">
+
+            <span>Seven</span>
+
+        </div>
+
+    </div>
 
 </section>
 
-<!-- Fotoğraf -->
+<!-- Photo Viewer -->
 
-<div id="viewer" class="hidden">
+<section id="viewer" class="hidden">
 
-<div class="viewerContent">
+    <div class="viewerContent">
 
-<img id="photo">
+        <img id="photo" src="" alt="">
 
-<button id="closeBtn">
+        <button id="closeBtn">
 
-Devam Et ❤️
+            Devam Et ❤️
 
-</button>
+        </button>
 
-</div>
+    </div>
 
-</div>
+</section>
 
 <!-- Final -->
 
-<section id="final" class="hidden">
+<section id="final" class="screen hidden">
 
-<div class="glass">
+    <div class="glass finalBox">
 
-<h1>
+        <h1>
 
-❤️ Her zaman iyi ki sen ❤️
+            ❤️ Her zaman iyi ki sen ❤️
 
-</h1>
+        </h1>
 
-<h2>
+        <h2>
 
-Tam 1161 gündür birlikteyiz...
+            Tam <span id="dayCount">1161</span> gündür birlikteyiz...
 
-</h2>
+        </h2>
 
-<p>
+        <h3>
 
-(9 Aralık 2026)
+            (9 Aralık 2026)
 
-</p>
+        </h3>
 
-<p>
+        <p>
 
-Ve seni ilk günkü gibi değil,
+            Ve seni ilk günkü gibi değil,
+            <br><br>
+            her geçen gün daha çok seviyorum. 💖
 
-her geçen gün daha çok seviyorum. 💖
+        </p>
 
-</p>
+        <p>
 
-<h3>
+            Bu sadece 1161 günün hikayesi...
 
-Bu sadece 1161 günün hikayesi...
+        </p>
 
-</h3>
+        <p>
 
-<h3>
+            Daha birlikte yazacağımız
+            <br>
+            kocaman bir ömür var. ❤️
 
-Daha birlikte yazacağımız
+        </p>
 
-kocaman bir ömür var. ❤️
+        <button id="continueBtn">
 
-</h3>
+            Devam Et 💞
 
-<h2>
+        </button>
 
-Sonsuza kadar sen ♾️❤️
+    </div>
 
-</h2>
+</section>
 
-</div>
+<!-- Ending -->
 
-<div id="hearts"></div>
+<section id="ending" class="screen hidden">
+
+    <div class="collage">
+
+        <img src="images/1.jpg" class="img1">
+        <img src="images/2.jpg" class="img2">
+        <img src="images/3.jpg" class="img3">
+        <img src="images/4.jpg" class="img4">
+        <img src="images/5.jpg" class="img5">
+
+    </div>
+
+    <h1>
+
+        Biz. ❤️
+
+    </h1>
+
+    <p>
+
+        Sonsuza kadar...
+
+    </p>
 
 </section>
 
@@ -155,18 +203,3 @@ Sonsuza kadar sen ♾️❤️
 
 </body>
 </html>
-<div id="ending" class="hidden">
-
-    <div class="heartCollage">
-
-        <img src="images/1.jpg">
-        <img src="images/2.jpg">
-        <img src="images/3.jpg">
-        <img src="images/4.jpg">
-        <img src="images/5.jpg">
-
-    </div>
-
-    <h1>Biz. ❤️</h1>
-
-</div>
