@@ -707,3 +707,46 @@ transform:scale(.75);
 }
 
 }
+
+
+/* ==========================
+   KRİTİK EKRAN GÖRÜNÜRLÜK DÜZELTMESİ
+========================== */
+
+#viewer.hidden,
+#final.hidden,
+#ending.hidden {
+    display: none !important;
+}
+
+#welcome.hidden,
+#cards.hidden {
+    display: none !important;
+}
+
+/* Görünen ekranların tıklanabilir olması */
+#viewer:not(.hidden),
+#final:not(.hidden),
+#ending:not(.hidden) {
+    pointer-events: auto;
+}
+
+/* Butonların tıklanabilirliği */
+button {
+    position: relative;
+    z-index: 1001;
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+/* Fotoğraf görüntüleyici katmanı */
+#viewer {
+    z-index: 999;
+}
+
+/* Ekran geçişleri */
+#final,
+#ending {
+    z-index: 900;
+}
+
