@@ -752,7 +752,25 @@ button {
 
 
 /* SON GÖRÜNÜRLÜK DÜZELTMESİ */
+/* EKRAN GÖRÜNÜRLÜĞÜ */
 .hidden {
     display: none !important;
 }
 
+/* EKRAN KATMANLARI */
+#viewer {
+    z-index: 999;
+}
+
+#final,
+#ending {
+    z-index: 900;
+}
+
+/* BUTONLAR */
+button {
+    position: relative;
+    z-index: 1001;
+    pointer-events: auto;
+    cursor: pointer;
+}
