@@ -190,8 +190,10 @@ function createStars(){
 // FİNAL TIKLAMA
 // ===============================
 
-finalPage.addEventListener("click",()=>{
+continueBtn.addEventListener("click", () => {
 
-    alert("❤️ Seni sonsuza kadar seveceğim. ❤️");
+    finalPage.style.display = "none";
+
+    document.getElementById("ending").classList.remove("hidden");
 
 });
