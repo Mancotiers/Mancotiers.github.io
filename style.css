@@ -750,3 +750,9 @@ button {
     z-index: 900;
 }
 
+
+/* SON GÖRÜNÜRLÜK DÜZELTMESİ */
+.hidden {
+    display: none !important;
+}
+
